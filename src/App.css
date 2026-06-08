@@ -1,38 +1,293 @@
-.App {
-  text-align: center;
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+html{
+scroll-behavior:smooth;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+body{
+background:#f5f7fa;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+/* Navbar */
+
+nav{
+background:#0f172a;
+padding:20px 60px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:1000;
 }
 
-.App-link {
-  color: #61dafb;
+.logo{
+color:#38bdf8;
+font-size:28px;
+font-weight:bold;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:25px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:500;
+}
+
+nav ul li a:hover{
+color:#38bdf8;
+}
+
+/* Hero */
+
+.hero{
+height:90vh;
+background:url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1600&q=80');
+background-size:cover;
+background-position:center;
+}
+
+.overlay{
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.65);
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+}
+
+.overlay h1{
+font-size:65px;
+}
+
+.overlay p{
+font-size:24px;
+margin:20px 0;
+}
+
+.btn{
+padding:15px 35px;
+background:#38bdf8;
+border:none;
+border-radius:30px;
+color:white;
+font-size:18px;
+cursor:pointer;
+}
+
+/* About */
+
+.about{
+padding:70px;
+text-align:center;
+background:white;
+}
+
+.about h2{
+margin-bottom:20px;
+color:#0f172a;
+}
+
+/* Events */
+
+.events{
+    padding:70px;
+    background:#eef2f7;
+}
+
+.events h2{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:35px;
+}
+
+.event-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    color:#0284c7;
+    margin-bottom:10px;
+}
+
+/* Statistics */
+
+.stats{
+padding:70px;
+background:white;
+text-align:center;
+}
+
+.stats h2{
+margin-bottom:40px;
+}
+
+.stats-container{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+}
+
+.stat-box{
+background:#0f172a;
+color:white;
+padding:30px;
+width:220px;
+border-radius:15px;
+}
+
+.stat-box h3{
+font-size:35px;
+margin-bottom:10px;
+}
+
+/* Schedule */
+
+.schedule{
+padding:70px;
+background:#eef2f7;
+}
+
+.schedule h2{
+text-align:center;
+margin-bottom:30px;
+}
+
+table{
+width:90%;
+margin:auto;
+border-collapse:collapse;
+background:white;
+}
+
+table th,
+table td{
+padding:15px;
+border:1px solid #ddd;
+text-align:center;
+}
+
+table th{
+background:#0284c7;
+color:white;
+}
+
+/* Gallery */
+
+.gallery{
+padding:70px;
+background:white;
+}
+
+.gallery h2{
+text-align:center;
+margin-bottom:30px;
+}
+
+.gallery-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:15px;
+}
+
+.gallery-grid img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:10px;
+}
+
+/* Registration */
+
+.register{
+padding:70px;
+background:#eef2f7;
+}
+
+.register h2{
+text-align:center;
+margin-bottom:30px;
+}
+
+form{
+max-width:700px;
+margin:auto;
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+input,
+select,
+textarea{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:1px solid #ccc;
+border-radius:8px;
+}
+
+.submit-btn{
+width:100%;
+padding:15px;
+background:#0284c7;
+color:white;
+border:none;
+font-size:18px;
+border-radius:10px;
+cursor:pointer;
+}
+
+/* Contact */
+
+.contact{
+padding:70px;
+text-align:center;
+background:white;
+}
+
+.contact h2{
+margin-bottom:20px;
+}
+
+/* Footer */
+
+footer{
+background:#0f172a;
+color:white;
+text-align:center;
+padding:20px;
 }
